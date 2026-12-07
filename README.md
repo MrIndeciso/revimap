@@ -44,3 +44,22 @@ This downloads the guides, scripts and paper CSVs. Each guide fetches the submod
 | CPU | Intel Xeon Gold 6418H, 32 vCPUs at 2.1 GHz | Intel Xeon Gold 6418H, 48 vCPUs at 2.1 GHz |
 | RAM | 128 GB | 128 GB |
 | Storage | 500 GB NVMe SSD | 2 TB NVMe SSD |
+
+
+## License and citation
+
+Revimap is available under the [this License](license-revimap.lic). Bundled third-party code
+is covered by the license notices included with it.
+
+If you use this work, please cite:
+
+```bibtex
+@inproceedings{revimap2027bertolini,
+  title = {REVIMAP: REinventing VIrtual Memory Addressing using Partitioned Spaces},
+  author = {Bertolini, Roberto Alessandro and Binosi, Lorenzo and Conficconi, Davide},
+  booktitle = {2027 IEEE International Symposium on High Performance Computer Architecture (HPCA)},
+  pages = {1-12},
+  year = {2027},
+  organization = {IEEE}
+}
+```
