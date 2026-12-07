@@ -1,0 +1,2 @@
+emt_ae/emt-boot-inputs.tar.gz filter=lfs diff=lfs merge=lfs -text
+xiangshan_ae/fpga/prebuilt-rtl.tar.gz filter=lfs diff=lfs merge=lfs -text

@@ -1,0 +1,11 @@
+[submodule "xiangshan"]
+	path = xiangshan
+	url = https://github.com/MrIndeciso/XiangShan.git
+[submodule "virtuoso"]
+	path = virtuoso
+	url = https://github.com/MrIndeciso/Virtuoso.git
+	branch = revimap
+[submodule "emt"]
+	path = emt
+	url = https://github.com/MrIndeciso/emt.git
+	branch = revimap

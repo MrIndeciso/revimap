@@ -1,0 +1,9 @@
+#!/busybox sh
+/busybox echo COMPAT_START
+value=$(/busybox awk 'BEGIN { for (i=1;i<=100000;i++) a[i]=i; for (i=1;i<=100000;i++) s+=a[i]; printf "%.0f\n",s }')
+if [ "$value" = "5000050000" ]; then
+    /busybox echo "COMPAT_PASS:$value"
+else
+    /busybox echo "COMPAT_FAIL:$value"
+fi
+/busybox poweroff -f

@@ -1,0 +1,10 @@
+/home/roberto/benchmarks/sqlite/build/speedtest1
+VMA_DETAILS: 00400000-00401000 r--p 00000000 fd:01 7602484                            /home/roberto/benchmarks/sqlite/build/speedtest1
+VMA_DETAILS: 00401000-00578000 r-xp 00001000 fd:01 7602484                            /home/roberto/benchmarks/sqlite/build/speedtest1
+VMA_DETAILS: 00578000-005cd000 r--p 00178000 fd:01 7602484                            /home/roberto/benchmarks/sqlite/build/speedtest1
+VMA_DETAILS: 005cd000-005d9000 rw-p 001cc000 fd:01 7602484                            /home/roberto/benchmarks/sqlite/build/speedtest1
+VMA_DETAILS: 005d9000-005e6000 rw-p 00000000 00:00 0 
+VMA_DETAILS: 7ffff7ff9000-7ffff7ffd000 r--p 00000000 00:00 0                          [vvar]
+VMA_DETAILS: 7ffff7ffd000-7ffff7fff000 r-xp 00000000 00:00 0                          [vdso]
+VMA_DETAILS: 7ffffffdd000-7ffffffff000 rw-p 00000000 00:00 0                          [stack]
+VMA_DETAILS: ffffffffff600000-ffffffffff601000 --xp 00000000 00:00 0                  [vsyscall]

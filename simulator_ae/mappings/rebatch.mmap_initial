@@ -1,0 +1,13 @@
+/home/roberto/benchmarks/DCPerf/benchmarks/rebatch/rebatchBench
+VMA_DETAILS: 555555554000-555555557000 r--p 00000000 fd:01 8651268                    /home/roberto/benchmarks/DCPerf/benchmarks/rebatch/rebatchBench
+VMA_DETAILS: 555555557000-55555555d000 r-xp 00003000 fd:01 8651268                    /home/roberto/benchmarks/DCPerf/benchmarks/rebatch/rebatchBench
+VMA_DETAILS: 55555555d000-55555555f000 r--p 00009000 fd:01 8651268                    /home/roberto/benchmarks/DCPerf/benchmarks/rebatch/rebatchBench
+VMA_DETAILS: 55555555f000-555555561000 rw-p 0000a000 fd:01 8651268                    /home/roberto/benchmarks/DCPerf/benchmarks/rebatch/rebatchBench
+VMA_DETAILS: 7ffff7fbf000-7ffff7fc3000 r--p 00000000 00:00 0                          [vvar]
+VMA_DETAILS: 7ffff7fc3000-7ffff7fc5000 r-xp 00000000 00:00 0                          [vdso]
+VMA_DETAILS: 7ffff7fc5000-7ffff7fc6000 r--p 00000000 fd:01 41806                      /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+VMA_DETAILS: 7ffff7fc6000-7ffff7ff1000 r-xp 00001000 fd:01 41806                      /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+VMA_DETAILS: 7ffff7ff1000-7ffff7ffb000 r--p 0002c000 fd:01 41806                      /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+VMA_DETAILS: 7ffff7ffb000-7ffff7fff000 rw-p 00036000 fd:01 41806                      /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+VMA_DETAILS: 7ffffffdd000-7ffffffff000 rw-p 00000000 00:00 0                          [stack]
+VMA_DETAILS: ffffffffff600000-ffffffffff601000 --xp 00000000 00:00 0                  [vsyscall]
