@@ -15,7 +15,7 @@ sudo apt-get install git
 ## 2. Clone the handout
 
 ```bash
-GIT_LFS_SKIP_SMUDGE=1 git clone https://github.com/MrIndeciso/revimap.git
+GIT_LFS_SKIP_SMUDGE=1 git clone https://github.com/necst/revimap.git
 cd revimap
 ```
 
